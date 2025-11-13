@@ -1,0 +1,5 @@
+package com.example.quizappg07
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
